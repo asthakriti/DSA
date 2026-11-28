@@ -5,6 +5,8 @@ public:
 
        string str="";
 
+       
+
        for(char c: s){
         if(isalnum(c)){
             str += tolower(c);
