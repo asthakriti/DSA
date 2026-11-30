@@ -19,9 +19,10 @@ public:
 
         }
 
-        mp[s[right]]=right;
 
         long_len=max(long_len,right-left+1);
+                mp[s[right]]=right;
+
 
         
 
