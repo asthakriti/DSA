@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/asthakriti/DSA/tree/master/0155-min-stack) |
+| [0706-design-hashmap](https://github.com/asthakriti/DSA/tree/master/0706-design-hashmap) |
 | [0981-time-based-key-value-store](https://github.com/asthakriti/DSA/tree/master/0981-time-based-key-value-store) |
 ## Depth-First Search
 |  |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/asthakriti/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0695-max-area-of-island](https://github.com/asthakriti/DSA/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/asthakriti/DSA/tree/master/0704-binary-search) |
+| [0706-design-hashmap](https://github.com/asthakriti/DSA/tree/master/0706-design-hashmap) |
 | [0733-flood-fill](https://github.com/asthakriti/DSA/tree/master/0733-flood-fill) |
 | [0867-transpose-matrix](https://github.com/asthakriti/DSA/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/asthakriti/DSA/tree/master/0875-koko-eating-bananas) |
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/asthakriti/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/asthakriti/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/asthakriti/DSA/tree/master/0567-permutation-in-string) |
+| [0706-design-hashmap](https://github.com/asthakriti/DSA/tree/master/0706-design-hashmap) |
 | [0981-time-based-key-value-store](https://github.com/asthakriti/DSA/tree/master/0981-time-based-key-value-store) |
 ## Binary Search
 |  |
@@ -340,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/asthakriti/DSA/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/asthakriti/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/asthakriti/DSA/tree/master/0206-reverse-linked-list) |
+| [0706-design-hashmap](https://github.com/asthakriti/DSA/tree/master/0706-design-hashmap) |
 | [0876-middle-of-the-linked-list](https://github.com/asthakriti/DSA/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
@@ -522,4 +526,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/asthakriti/DSA/tree/master/0973-k-closest-points-to-origin) |
+## Hash Function
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/asthakriti/DSA/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
