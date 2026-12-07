@@ -171,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/asthakriti/DSA/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/asthakriti/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/asthakriti/DSA/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1642-furthest-building-you-can-reach](https://github.com/asthakriti/DSA/tree/master/1642-furthest-building-you-can-reach) |
 ## Matrix
 |  |
 | ------- |
@@ -379,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/asthakriti/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0912-sort-an-array](https://github.com/asthakriti/DSA/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/asthakriti/DSA/tree/master/0973-k-closest-points-to-origin) |
+| [1642-furthest-building-you-can-reach](https://github.com/asthakriti/DSA/tree/master/1642-furthest-building-you-can-reach) |
 ## Quickselect
 |  |
 | ------- |
@@ -496,6 +498,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/asthakriti/DSA/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/asthakriti/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0881-boats-to-save-people](https://github.com/asthakriti/DSA/tree/master/0881-boats-to-save-people) |
+| [1642-furthest-building-you-can-reach](https://github.com/asthakriti/DSA/tree/master/1642-furthest-building-you-can-reach) |
 ## Interactive
 |  |
 | ------- |
