@@ -4,25 +4,19 @@ public:
         
         sort(people.begin(),people.end());
 
-        int left=0;
-        int right=people.size()-1;
-        int cnt=0;
+        int i=0; int j=people.size()-1; int boats=0;
 
-        while(left<=right){
-            int lightes_person=people[left];
-            int heaviest_person=people[right];
-
-            int both_wg=lightes_person+heaviest_person;
-
-            if(right!=left && both_wg<=limit){
-                
-                left++;
+        while(i<j){
+            if(people[i]+people[j]<=limit){
+                i++;
             }
+            
 
-            right--;
-            cnt++;
-           
+            j--;boats++;
         }
-        return cnt;
+        if(j==i){
+            boats++;
+        }
+        return boats;
     }
 };
