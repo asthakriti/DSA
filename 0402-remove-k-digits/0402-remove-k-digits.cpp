@@ -2,54 +2,47 @@ class Solution {
 public:
     string removeKdigits(string s, int k) {
 
-       stack<char>st;
+     stack<char> st;
 
-       st.push(s[0]);
-       int i=1;
+     for(auto ch:s){
 
-       while(i<s.size()){
-
-        cout<<"oiuhgytfdr"<<endl;
-
-        while(!st.empty() && st.top()>s[i] && k>0){
-            st.pop();
-            cout<<"oiuhjihugytgytfdr"<<endl;
-            k--;
-
+        while(!st.empty()&&k>0 && st.top()>ch){
+            st.pop();k--;
         }
 
-        st.push(s[i]);
+        st.push(ch);
+     }
+
+     while(!st.empty() && k>0){
+        st.pop();k--;
+     }
+
+    string s1="";
+
+    while(!st.empty()){
+        s1 += st.top(); st.pop();
+     }
+
+     reverse(s1.begin(),s1.end());
+
+    cout<<"s1="<<s1<<endl;
+
+    int i=0;
+    while(s1.size()>i && s1[i]=='0'){
         i++;
+     }
 
-       }
+     cout<<"i="<<i<<endl;
 
-       while(!st.empty() && k>0){
-        st.pop();
-        k--;
-       }
+    string ans="";
 
-       string ans="";
+    while(i<s1.size()){
+        ans+=s1[i];
+        i++;
+    }
 
-       while(!st.empty()){
-        ans+=st.top();
-        st.pop();
-       }
+    return ans==""?"0":ans;
 
-       cout<<"jhiguku"<<ans<<endl;
-
-       reverse(ans.begin(),ans.end());
-
-              cout<<"jhiguvfdscdku"<<ans<<endl;
-
-
-       int j=0;
-       while(j<ans.size()&& ans[j]=='0'){
-        j++;
-       }
-
-       ans=ans.substr(j);
-
-       return ans==""?"0":ans;
        
     }
 };
