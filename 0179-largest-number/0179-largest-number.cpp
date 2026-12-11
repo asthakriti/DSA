@@ -1,32 +1,26 @@
 class Solution {
 public:
     string largestNumber(vector<int>& nums) {
-        
-        vector<string> ch;
+
+        vector<string> st; 
 
         for(auto num:nums){
-            ch.push_back(to_string(num));
+            st.push_back(to_string(num));
         }
-
-        sort(ch.begin(),ch.end(), [](string a,string b){
+        
+        sort(st.begin(),st.end(),[](string& a, string& b){
             return a+b>b+a;
         });
 
-        string ans="";
+        if(st[0]=="0") return "0";
 
-        for(auto it:ch){
-            ans+=it;
+        string s="";
+
+        for(auto x:st){
+            s+=x;
         }
 
-        int j=0;
-        while(j<ans.size() && ans[j]=='0'){
-            j++;
-        }
-
-        ans=ans.substr(j);
-
-        
-
-        return ans==""?"0":ans;
+        return s;
+      
     }
 };
