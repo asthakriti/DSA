@@ -2,23 +2,20 @@ class Solution {
 public:
     int jump(vector<int>& nums) {
       
-      //if i am going from left to right 
-      //through i 
-      //i will find max_farth i can go using all idx
-      int jump=0;
-      int max_far=0;
-      int cur_edge=0;
+     int jump=0,farthest=0,cur_end=0;
 
-    for(int i=0;i<nums.size()-1;i++){
-      max_far=max(max_far,i+nums[i]);
+     for(int i=0;i<nums.size()-1;i++){
 
-      if(i==cur_edge){
-        //i need to take jump
-        jump++;
-        cur_edge=max_far;
-      }
-    }
-    return jump;
+        farthest=max(farthest,nums[i]+i);
+
+        if(i==cur_end){//zone ends here
+            jump++;
+            cur_end=farthest;
+        }
+     }
+
+     return jump;
+     
     }
 
 };
